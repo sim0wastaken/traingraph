@@ -39,7 +39,7 @@ environs==11.2.1
 executing==2.2.0
 fastapi==0.162.0
 fastuuid==0.14.0
-filelock==3.20.3
+filelock==4.3.0
 fnllm==0.4.1
 fonttools==4.67.0
 frozenlist==1.8.0
